@@ -1,0 +1,10 @@
+# Only publish the ML sources, the reviewed C model and usage instructions.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/auto_label_dataset.py
+!/train.py
+!/c_export/
+!/c_export/gait_model.c
+!/c_export/gait_model.h
