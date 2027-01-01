@@ -14,7 +14,7 @@ This repository contains the Python labeling and training code and a standalone 
 
 ## Run the C model
 
-The [C implementation](c_export/gait_model.c) includes the feature extraction, standardization parameters and classifier weights. It runs without Python or a trained model file. The [header](c_export/gait_model.h) supports C and C++ callers.
+The [C implementation](c_export/gait_model.c) on ESP32 development board includes the feature extraction, standardization parameters and classifier weights. It runs without Python or a trained model file. The [header](c_export/gait_model.h) supports C and C++ callers.
 
 Save this example as `demo.c` in the repository root.
 
