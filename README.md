@@ -2,7 +2,7 @@
 
 **Six-phase gait classification from plantar pressure and inertial sensing**
 
-Regeneron ISEF 2026 · ETSD021 · Zimu Wang
+For the personal project of Regeneron ISEF 2026 · ETSD021 · Zimu Wang
 
 ## Why I built it
 
